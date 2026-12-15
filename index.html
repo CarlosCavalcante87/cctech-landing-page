@@ -413,6 +413,23 @@ nav.main .so-mob{display:none}
   .cta-banner-bar .btn-loja .pop{bottom:calc(100% + 14px);right:0;transform:translateY(8px) scale(.94);transform-origin:bottom right}
   .btn-loja:hover .pop,.btn-loja:focus-visible .pop{opacity:1;visibility:visible;transform:none}
 }
+/* Botão de avaliações do Google: versão compacta (texto continua em 1 linha) */
+.rating,.rating:is(a){gap:8px;padding:5px 13px;font-size:.82rem;border-width:2px;margin-bottom:22px}
+.rating strong{font-size:.92rem}
+.rating-score{gap:2px}
+.rating .stars{gap:1px}
+.rating .stars svg{width:11px;height:11px}
+.rating-text{white-space:nowrap}
+.rating,.rating:is(a){display:flex;width:fit-content;margin-left:auto;margin-right:auto}
+@media(max-width:900px){.rating,.rating:is(a){display:inline-flex;align-self:center;width:fit-content;max-width:100%;padding:5px 13px;font-size:.82rem;margin-bottom:0;margin-left:auto;margin-right:auto}}
+.cores-label{margin:0 0 10px;color:var(--ink-soft);font-weight:700;font-size:.95rem}
+.tinta-topo{margin-bottom:24px}
+.faq .compat{margin:0;padding:0 22px 20px}
+.faq .compat p{padding:0;font-weight:500;color:var(--ink-soft);font-size:1rem;margin:0 0 12px}
+@media(max-width:480px){.faq .compat{padding:0 14px 18px}.faq .compat ul{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:900px) and (min-width:481px){.faq .compat ul{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:901px){.faq .compat ul{grid-template-columns:repeat(4,1fr)}}
+.hero h1 em{display:block;text-align:center}
 </style>
 </head>
 <body class="no-js">
@@ -449,7 +466,7 @@ nav.main .so-mob{display:none}
     <div class="wrap hero-in">
       <div>
         <span class="eyebrow" id="status" data-s="open" role="status" aria-live="polite"><i></i><span id="status-txt">Atendimento em Lago da Pedra - MA</span></span>
-        <h1>Impressora parou? Computador travando? <em>A <span class="cc">CC</span>TECH resolve.</em></h1>
+        <h1>Impressora parou? Computador travando? <em><span class="cc">CC</span>TECH resolve.</em></h1>
         <a class="rating" href="https://www.google.com/maps/place/CCtech+Inform%C3%A1tica/@-4.5663891,-45.1223946,19.5z/data=!4m6!3m5!1s0x92cca94974a2c141:0xde54d7de6c9b09ac!8m2!3d-4.5659264!4d-45.1224222!16s%2Fg%2F11fq88l8bv?hl=pt-BR" target="_blank" rel="noopener" aria-label="Nota 5,0 — Avaliações no Google"><span class="rating-score"><strong>5,0</strong><span class="stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbc04" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.800 5.800 21.100 7 14.200 2 9.300l6.900-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbc04" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.800 5.800 21.100 7 14.200 2 9.300l6.900-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbc04" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.800 5.800 21.100 7 14.200 2 9.300l6.900-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbc04" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.800 5.800 21.100 7 14.200 2 9.300l6.900-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbc04" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.800 5.800 21.100 7 14.200 2 9.300l6.900-1z"/></svg></span></span><span class="rating-text">Avaliações no Google</span></a>
         <p class="lead">Manutenção preventiva e corretiva em impressoras e computadores, e tinta original Epson. Tudo combinado pelo WhatsApp, sem enrolação.</p>
         <div class="hero-ctas">
@@ -529,14 +546,7 @@ nav.main .so-mob{display:none}
 
       <div class="tinta-topo">
         <span class="kicker">Tinta original Epson</span>
-        <p class="intro" style="margin-bottom:0">Tinta paralela estraga o cabeçote e sai caro depois. Aqui você compra a T544 original, na cor que a sua EcoTank está pedindo. Toque na cor para ver a garrafa:</p>
-        <div class="cores" role="group" aria-label="Escolha a cor da tinta">
-          <button type="button" class="cor" data-cor="Preta" aria-pressed="true"><i style="background:#16181a"></i>Preta</button>
-          <button type="button" class="cor" data-cor="Ciano" aria-pressed="false"><i style="background:#06aed5"></i>Ciano</button>
-          <button type="button" class="cor" data-cor="Magenta" aria-pressed="false"><i style="background:#e83e8c"></i>Magenta</button>
-          <button type="button" class="cor" data-cor="Amarela" aria-pressed="false"><i style="background:#ffd21f"></i>Amarela</button>
-          <button type="button" class="cor kit" data-cor="Kit com as 4 cores" aria-pressed="false"><i style="background:linear-gradient(90deg,#16181a 0 25%,#06aed5 25% 50%,#e83e8c 50% 75%,#ffd21f 75%)"></i>Kit com as 4 cores</button>
-        </div>
+        <p class="intro" style="margin-bottom:0">Tinta paralela estraga o cabeçote e sai caro depois. Aqui você compra a T544 original, na cor que a sua EcoTank está pedindo.</p>
       </div>
 
       <figure class="tinta-foto">
@@ -570,11 +580,15 @@ nav.main .so-mob{display:none}
             <div class="v"><div class="l1"><strong>R$ 260,00</strong><small>PIX ou dinheiro</small></div><small class="l2">R$ 280,00 no cartão (até 3x)</small></div>
           </div>
         </div>
-        <div class="compat">
-          <p>Impressoras compatíveis</p>
-          <ul><li>L1110</li><li>L1210</li><li>L3110</li><li>L3150</li><li>L3160</li><li>L3210</li><li>L3250</li><li>L3251</li><li>L3260</li><li>L5190</li><li>L5290</li></ul>
+        <p class="cores-label" id="cores-label">Toque na cor para ver a garrafa:</p>
+        <div class="cores" style="margin-bottom:18px" role="group" aria-labelledby="cores-label">
+          <button type="button" class="cor" data-cor="Preta" aria-pressed="true"><i style="background:#16181a"></i>Preta</button>
+          <button type="button" class="cor" data-cor="Ciano" aria-pressed="false"><i style="background:#06aed5"></i>Ciano</button>
+          <button type="button" class="cor" data-cor="Magenta" aria-pressed="false"><i style="background:#e83e8c"></i>Magenta</button>
+          <button type="button" class="cor" data-cor="Amarela" aria-pressed="false"><i style="background:#ffd21f"></i>Amarela</button>
+          <button type="button" class="cor kit" data-cor="Kit com as 4 cores" aria-pressed="false"><i style="background:linear-gradient(90deg,#16181a 0 25%,#06aed5 25% 50%,#e83e8c 50% 75%,#ffd21f 75%)"></i>Kit com as 4 cores</button>
         </div>
-        <a class="btn btn-wa" id="btn-tinta" href="https://wa.me/5599984551856?text=Ol%C3%A1!%20Quero%20comprar%20tinta%20original%20Epson%20T544%20na%20cor%20Preta." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.96-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.68.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.81-1.21.34-.6.34-1.13.24-1.23-.1-.11-.23-.16-.48-.29"/></svg> <span id="btn-tinta-texto">Pedir a T544 Preta no WhatsApp</span></a>
+        <a class="btn btn-wa" id="btn-tinta" href="https://wa.me/5599984551856?text=Ol%C3%A1!%20Quero%20comprar%20tinta%20original%20Epson%20T544%20na%20cor%20Preta." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.96-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.68.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.81-1.21.34-.6.34-1.13.24-1.23-.1-.11-.23-.16-.48-.29"/></svg> <span id="btn-tinta-texto">Pedir a tinta "Preta" no WhatsApp</span></a>
       </div>
     </div>
   </section>
@@ -622,6 +636,7 @@ nav.main .so-mob{display:none}
       <div class="faq">
         <details><summary>Vocês atendem em domicílio?</summary><p>Não. A manutenção é feita somente na oficina, no bairro Serra Dourada, em Lago da Pedra - MA, e com agendamento pelo WhatsApp. Assim o equipamento passa por todos os testes na bancada.</p></details>
         <details><summary>A tinta T544 é original mesmo?</summary><p>Sim, é a garrafa original Epson T544, de 65 ml, nas cores preta, ciano, magenta e amarela, para impressoras da linha EcoTank. Nada de tinta paralela.</p></details>
+        <details><summary>Quais impressoras usam a tinta T544?</summary><div class="compat"><p>A T544 serve nestes modelos Epson EcoTank:</p><ul><li>L1110</li><li>L1210</li><li>L3110</li><li>L3150</li><li>L3160</li><li>L3210</li><li>L3250</li><li>L3251</li><li>L3260</li><li>L5190</li><li>L5290</li></ul></div></details>
         <details><summary>Vocês entregam a tinta?</summary><p>Sim, entregamos dentro de Lago da Pedra: R$ 75 à vista (PIX ou dinheiro) ou R$ 80 no cartão. Se preferir retirar na oficina, sai por R$ 65 no PIX ou dinheiro, ou R$ 75 no cartão em até 3x.</p></details>
         <details><summary>Quais impressoras vocês consertam?</summary><p>Epson (principalmente a linha EcoTank), HP e Canon — manutenção preventiva e corretiva. Também fazemos manutenção em computadores e notebooks de todas as marcas.</p></details>
       </div>
@@ -740,7 +755,7 @@ nav.main .so-mob{display:none}
     document.getElementById('precos-un').hidden=kit;document.getElementById('precos-kit').hidden=!kit;
     document.querySelectorAll('[data-foto]').forEach(function(f){var on=f.getAttribute('data-foto')===c;f.classList.toggle('on',on);f.setAttribute('aria-hidden',on?'false':'true')});
     document.getElementById('tinta-cap').textContent=kit?'Combo Epson 544 · 4 garrafas de 65 ml (preta, ciano, magenta e amarela)':'T544 '+c+' · garrafa original de 65 ml';
-    texto.textContent=kit?"Pedir o kit T544 no WhatsApp":"Pedir a T544 "+c+" no WhatsApp";
+    texto.textContent=kit?"Pedir o kit T544 no WhatsApp":'Pedir a tinta "'+c+'" no WhatsApp';
   })});
 
   /* Reveal */
